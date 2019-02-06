@@ -1,3 +1,5 @@
+
+***
 ## Overview
 
 JSBeatDown is a classic arcade-style beat-em-up where the user will control a character who must defeat opponents before they can walk to the next screen. The game will be fairly easy to play, as most of the enjoyment from this type of game doesnt come from the difficulty, but from satisfying animations. The game is inspired by games such as Streets of Rage and Double Dragon. https://en.wikipedia.org/wiki/Streets_of_Rage
@@ -80,3 +82,5 @@ Upon 'Game Over' a scoreboard modal will slide down listing the player's previou
   * Temporary control reverse.
   * Temporary laser turret that destroys obstacles.
 * Hostile entity. Moves toward player and causes game over upon collision.
+
+***
