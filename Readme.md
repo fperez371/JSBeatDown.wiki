@@ -34,7 +34,7 @@ Upon 'Game Over' a scoreboard modal will slide down listing the player's previou
 * `beatdown.js` handles rendering the canvas, which in this case will mostly be a continuous scroll over an image
 * `player.js` receives input and outputs reaction and position.
 * `badGuys.js` handles the logic and movement for enemies
-* `scoreboard.js` fetches scores and displays them in a on defeat.
+* `scoreboard.js` fetches scores and displays them on defeat.
 
 ### MVPs
 - [x] Basic visuals and an interactive interface.
@@ -44,19 +44,17 @@ Upon 'Game Over' a scoreboard modal will slide down listing the player's previou
 
 ### Development timeline
 
-##### Weekend:
-- [x] Finish brainstorming, concept, and proposal.
-- [x] Finish basic project skeleton and essentials.
-
 ##### Day 1:
-- [x] Briefly review games using canvas from the instructional curriculum.
-- [x] Complete basic page skeleton and functionality.
-- [x] Complete board design and rendering.
+- [x] Finish planning, project proposal, and determining obstacles/places for further research.
+- [x] Review canvas games in curriculum/do snake tutorial on mdn
 
 ##### Day 2:
-- [x] Complete player avatar rendering and functionality.
-- [x] Start obstacle rendering and functionality.
-- [x] Ideally finish obstacle rendering and functionality.
+- [x] Complete board design and rendering.
+- [x] Experiment with rendering sprites for characters
+
+##### Day 2:
+- [x] Complete player sprite, make them functional
+- [x] Start enemy rendering/functionality
 
 ##### Day 3:
 - [x] Implement obstacle/player collision.
@@ -64,19 +62,14 @@ Upon 'Game Over' a scoreboard modal will slide down listing the player's previou
 - [x] Scoreboard rendering.
 
 ##### Day 4:
-- [x] Add flair and flashy visuals.
-- [x] Finish styling page.
-- [x] Complete MVPs and iron out project.
+- [x] Complete MVPs
+- [x] Clean up code
 
 ##### Day 5:
 - [x] Implement bonus features.
 
 ### Bonus features
-* Items that may help or hinder the player:
-  * Shield protecting from a single collision.
-  * Temporary x2 speed for player avatar.
-  * Temporary control reverse.
-  * Temporary laser turret that destroys obstacles.
-* Hostile entity. Moves toward player and causes game over upon collision.
+* 
+* Boss battle: at the end of the level players will encounter an enemy with a larger sprite and different attacks
 
 ***
