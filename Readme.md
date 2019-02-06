@@ -14,37 +14,33 @@ JSBeatDown is a classic arcade-style beat-em-up where the user will control a ch
 
 ### Wireframes
 
-![image](./images/mywire.jpg)
+![wireframes](https://github.com/fperez371/JSBeatDown/blob/master/images/mywire.jpg)
 
-The app will consist of a single page with a play button, a scoreboard button, links to the Github repository and developer LinkedIn.
+The app will consist of a single page with a play button as well as brief text instructions, a scoreboard button, links to the Github repository and developer LinkedIn.
 
-Upon pressing play the game starts and a single line of text being instructions appear on the screen and fade out as the user is given a chance to get accustomed to controlling the avatar.
+Upon pressing play the game starts and the user can quickly get used to what is a very simple control scheme.
 
-After a few seconds the first obstacles start to spawn and quickly grow in number as the game continues on.
+The first enemy will immediately spawn, giving the user a chance to try out their moves. As they get closer to the end of the level more enemies will spawn.
 
-Upon 'Game Over' a scoreboard modal will slide down listing the player's previous score along with a list of the top ten scores, highlighting their name if they've made it amongst them. A 'Play Again' button will be included on this modal.
+Upon 'Game Over' a scoreboard modal will slide down listing the player's previous score along with a list of the top ten scores, highlighting their name if they've made it amongst them. A 'Continue' button will be included, allowing the player to continue without losing their progress but returning their high score to 0.
 
 ##### Technologies employed
 
 * Vanilla JavaScript for game logic.
 * HTML5 Canvas for rendering.
-* Howler.js (or HTML audio player) for game background music.
 * Webpack to bundle various scripts into a single source.
-* React.js for basic page structure and functionality.
 
 ##### Main files
-* `wormhole.js` main structure of the canvas and center of game logic.
-* `board.js` responsible for rendering the board.
+* `beatdown.js` handles rendering the canvas, which in this case will mostly be a continuous scroll over an image
 * `player.js` receives input and outputs reaction and position.
-* `obstacle.js` handles individual obstacles throughout their life-span.
-* `scorebaord.jsx` fetches scores and displays them in a `<ul></ul>`.
+* `badGuys.js` handles the logic and movement for enemies
+* `scoreboard.js` fetches scores and displays them in a on defeat.
 
 ### MVPs
 - [x] Basic visuals and an interactive interface.
-- [x] Player can move avatar around the circle.
-- [x] Obstacles generate and move outward toward the edge of the circle.
-- [x] Obstacles cause 'Game Over' upon collision.
-- [x] Window styling scoreboard modal.
+- [x] Player can move around the street, and movement appears fluid, as well as allowing movement up and down.
+- [x] Enemies spawn and appropriately cycle through sprites for attacks, as well as engaging the player.
+- [x] Scoreboard modal/ continue option.
 
 ### Development timeline
 
