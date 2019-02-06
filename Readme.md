@@ -14,7 +14,7 @@ JSBeatDown is a classic arcade-style beat-em-up where the user will control a ch
 
 ### Wireframes
 
-![Optional Text](../master/images/mywire.jpg)
+![Optional Text](../images/mywire.jpg)
 
 The app will consist of a single page with a play button, a scoreboard button, links to the Github repository and developer LinkedIn.
 
