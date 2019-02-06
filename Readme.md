@@ -2,14 +2,14 @@
 ***
 ## Overview
 
-JSBeatDown is a classic arcade-style beat-em-up where the user will control a character who must defeat opponents before they can walk to the next screen. The game will be fairly easy to play, as most of the enjoyment from this type of game doesnt come from the difficulty, but from satisfying animations. The game is inspired by games such as Streets of Rage and Double Dragon. https://en.wikipedia.org/wiki/Streets_of_Rage
+JSBeatDown is a classic arcade-style beat-em-up where the user will control a character who must defeat opponents before they can walk to the next screen. The game will be fairly easy to play, as most of the enjoyment from this type of game doesn't come from the difficulty, but from satisfying and stylish animations. The game is inspired by games such as Streets of Rage and Double Dragon. https://en.wikipedia.org/wiki/Streets_of_Rage
 
 ### Functionality
 
 * Users can press left/right/up/down arrow keys to move in a given direction around the rectangular screen.
 * Enemies will spawn as the player advances to the right, the player is never permitted to move left once the screen has advanced to the next section.
-* The game ends if a player runs out of health and continues.
-* Players can punch, and if I can find the correct sprites, also kick.
+* The game ends if a player runs out of health and extra lives.
+* Players can punch and - if I can find the correct sprites - also kick.
 * Defeating more enemies increases the score, which can be saved under a username for high scores.
 
 ### Wireframes
@@ -57,19 +57,22 @@ Upon 'Game Over' a scoreboard modal will slide down listing the player's previou
 - [x] Start enemy rendering/functionality
 
 ##### Day 3:
-- [x] Implement obstacle/player collision.
+- [x] Implement player attack collision with enemy.
 - [x] Finish game over condition.
 - [x] Scoreboard rendering.
 
 ##### Day 4:
+- [x] Add music
 - [x] Complete MVPs
 - [x] Clean up code
 
 ##### Day 5:
-- [x] Implement bonus features.
+- [x] Ideally bonus features, otherwise more debugging
 
 ### Bonus features
-* 
+* Two-player: If there is enough time, implementing an optional second player.
+* Chicken: players can step over this food item to restore health
+* Cola: Players who step on this will receive a temporary invulnerability
 * Boss battle: at the end of the level players will encounter an enemy with a larger sprite and different attacks
 
 ***
